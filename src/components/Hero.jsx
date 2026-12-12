@@ -171,7 +171,7 @@ export default function Hero({ onNavigate, repoCount, liveCount }) {
 
             <div className="profile-avatar-shell">
               <img
-                src="/assets/profile.webp"
+                src="/assets/profile.jpg"
                 alt="Abhishek Kumar — Full Stack Developer and AI/ML Engineer"
                 className="profile-avatar-img"
                 width="360"
